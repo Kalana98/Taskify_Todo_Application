@@ -1,0 +1,43 @@
+/* === App Background === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* deep dark gradient */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  transition: all 0.3s ease;
+}
+
+/* Optional: subtle animated stars effect */
+body::before {
+  content: '';
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(#ffffff10 1px, transparent 1px) repeat;
+  background-size: 50px 50px;
+  top: -50%;
+  left: -50%;
+  animation: starMove 200s linear infinite;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.1;
+}
+
+@keyframes starMove {
+  from { transform: translate(0, 0); }
+  to { transform: translate(50px, 50px); }
+}
+
+/* Center the main app container */
+app-root {
+  position: relative;
+  z-index: 1; /* make sure form and task list are above the background */
+  width: 90%;
+  max-width: 720px;
+}
+

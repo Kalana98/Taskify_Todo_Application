@@ -1,0 +1,7 @@
+<div class="form-container">
+  <h2>Add New Task</h2>
+  <input [(ngModel)]="task.title" placeholder="Title" />
+  <textarea [(ngModel)]="task.description" placeholder="Description"></textarea>
+
+  <button (click)="saveTask()">Save Task</button>
+</div>
